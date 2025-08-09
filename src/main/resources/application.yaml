@@ -1,0 +1,16 @@
+database:
+    host: host
+
+player:
+    age: 41
+    address: HN
+    map: {k1: v1, k2: v2}
+    list: 
+        - item1
+    isActive: true
+    birth: 2024/01/01
+
+# ! Setting profile cho môi trường
+spring:
+    profiles:
+        active: test
